@@ -1,3 +1,4 @@
+*About this folder*
 Here are some of the tasks I did for my ML classes.
 I only uploaded files that are below the GitHub limit. 
 So, files like Exploratory Data Analysis from preprocessing or some resulting files are missing here, but I can give a link to them via google drive, if needed.
