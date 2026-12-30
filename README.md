@@ -5,7 +5,7 @@ This repository contains a collection of several assignments completed as part o
 The tasks were based on synthetic datasets generated according to requirements provided by Sberbank. The specific requirements and task descriptions can be found in the introductory text cells of the respective Jupyter Notebook (.ipynb) files.
 
 <h2>Repository Contents and Limitations</h2>
-Due to GitHub's file size limitations, I have only uploaded files that fall within the permitted size limits. As a result, some files are missing, including parts of the Exploratory Data Analysis (EDA) performed during preprocessing and certain generated output files.
+Due to GitHub's file size limitations, I have only uploaded files that fall within the permitted size limits. As a result, some files are missing, including parts of the Exploratory Data Analysis (EDA.html) file and certain generated output files.
 
 If needed, I can provide access to the missing files via Google Drive.
 
